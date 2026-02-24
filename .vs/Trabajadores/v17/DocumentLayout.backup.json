@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|c:\\users\\jjjja\\desktop\\ptecnica\\trabajadores\\trabajadores\\views\\trabajador\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|solutionrelative:trabajadores\\views\\trabajador\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|c:\\users\\jjjja\\desktop\\ptecnica\\trabajadores\\trabajadores\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|solutionrelative:trabajadores\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|c:\\users\\jjjja\\desktop\\ptecnica\\trabajadores\\trabajadores\\controllers\\trabajadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|solutionrelative:trabajadores\\controllers\\trabajadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|c:\\users\\jjjja\\desktop\\ptecnica\\trabajadores\\trabajadores\\views\\trabajador\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|solutionrelative:trabajadores\\views\\trabajador\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|c:\\users\\jjjja\\desktop\\ptecnica\\trabajadores\\trabajadores\\validations\\documentovalidoattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|solutionrelative:trabajadores\\validations\\documentovalidoattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|c:\\users\\jjjja\\desktop\\ptecnica\\trabajadores\\trabajadores\\views\\trabajador\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|solutionrelative:trabajadores\\views\\trabajador\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|c:\\users\\jjjja\\desktop\\ptecnica\\trabajadores\\trabajadores\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|solutionrelative:trabajadores\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|c:\\users\\jjjja\\desktop\\ptecnica\\trabajadores\\trabajadores\\models\\trabajador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5F8B8FC-837C-4D27-848B-2215105AEA0C}|Trabajadores\\Trabajadores.csproj|solutionrelative:trabajadores\\models\\trabajador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 149,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DocumentoValidoAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Validations\\DocumentoValidoAttribute.cs",
+              "RelativeDocumentMoniker": "Trabajadores\\Validations\\DocumentoValidoAttribute.cs",
+              "ToolTip": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Validations\\DocumentoValidoAttribute.cs",
+              "RelativeToolTip": "Trabajadores\\Validations\\DocumentoValidoAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:31:11.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Views\\Trabajador\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Trabajadores\\Views\\Trabajador\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Views\\Trabajador\\Edit.cshtml",
+              "RelativeToolTip": "Trabajadores\\Views\\Trabajador\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-05T23:55:52.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TrabajadorController.cs",
+              "DocumentMoniker": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Controllers\\TrabajadorController.cs",
+              "RelativeDocumentMoniker": "Trabajadores\\Controllers\\TrabajadorController.cs",
+              "ToolTip": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Controllers\\TrabajadorController.cs",
+              "RelativeToolTip": "Trabajadores\\Controllers\\TrabajadorController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T22:38:43.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Program.cs",
+              "RelativeDocumentMoniker": "Trabajadores\\Program.cs",
+              "ToolTip": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Program.cs",
+              "RelativeToolTip": "Trabajadores\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T17:36:27.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Registrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Views\\Trabajador\\Registrar.cshtml",
+              "RelativeDocumentMoniker": "Trabajadores\\Views\\Trabajador\\Registrar.cshtml",
+              "ToolTip": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Views\\Trabajador\\Registrar.cshtml",
+              "RelativeToolTip": "Trabajadores\\Views\\Trabajador\\Registrar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-05T23:55:08.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Views\\Trabajador\\Index.cshtml",
+              "RelativeDocumentMoniker": "Trabajadores\\Views\\Trabajador\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Views\\Trabajador\\Index.cshtml",
+              "RelativeToolTip": "Trabajadores\\Views\\Trabajador\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-05T23:39:12.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Trabajadores\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Trabajadores\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-05T22:52:11.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Trabajador.cs",
+              "DocumentMoniker": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Models\\Trabajador.cs",
+              "RelativeDocumentMoniker": "Trabajadores\\Models\\Trabajador.cs",
+              "ToolTip": "C:\\Users\\jjjja\\Desktop\\pTecnica\\Trabajadores\\Trabajadores\\Models\\Trabajador.cs",
+              "RelativeToolTip": "Trabajadores\\Models\\Trabajador.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T22:10:22.463Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

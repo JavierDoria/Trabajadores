@@ -1,0 +1,47 @@
+﻿@model IEnumerable<Trabajadores.Models.Trabajador>
+
+<h2>Lista de Trabajadores</h2>
+
+<a asp-action="Registrar" class="btn btn-primary">
+    Nuevo Trabajador
+</a>
+
+<table class="table table-striped mt-3">
+    <thead>
+        <tr>
+            <th>Nombre Completo</th>
+            <th>Tipo Documento</th>
+            <th>Número Documento</th>
+            <th>Sexo</th>
+            <th>Fecha Nacimiento</th>
+            <th>Dirección</th>
+            <th>Foto</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var t in Model)
+        {
+            <tr>
+                <td>@t.Nombres @t.Apellidos</td>
+                <td>@t.TipoDocumento</td>
+                <td>@t.NumeroDocumento</td>
+                <td>@t.Sexo</td>
+                <td>@t.FechaNacimiento.ToShortDateString()</td>
+                <td>@t.Direccion</td>
+                <td>
+                    @if (!string.IsNullOrEmpty(t.Foto))
+                    {
+                        <img src="@Url.Content("~/images/" + t.Foto)" width="50" />
+                    }
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@t.IdTrabajador" class="btn btn-sm btn-warning">Editar</a>
+                    <form asp-action="Delete" asp-route-id="@t.IdTrabajador" method="post" style="display:inline;">
+                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('¿Eliminar este trabajador?');">Eliminar</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

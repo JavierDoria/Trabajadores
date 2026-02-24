@@ -1,0 +1,44 @@
+﻿@model List<Trabajadores.Models.Trabajador>
+
+<h2 class="mb-3">Listado de Trabajadores</h2>
+
+<form asp-action="Create" method="post" enctype="multipart/form-data" class="mb-4">
+    <input name="Nombres" class="form-control mb-2" placeholder="Nombres" />
+    <input name="Apellidos" class="form-control mb-2" placeholder="Apellidos" />
+
+    <select name="Sexo" class="form-control mb-2">
+        <option>Masculino</option>
+        <option>Femenino</option>
+    </select>
+
+    <input type="file" name="FotoFile" class="form-control mb-2" />
+
+    <button class="btn btn-primary">Guardar</button>
+</form>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Foto</th>
+            <th>Nombres</th>
+            <th>Apellidos</th>
+            <th>Sexo</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr style="background-color:@(item.Sexo == "M" ? "#cce5ff" : "#ffe5cc")">
+                <td>
+                    @if (!string.IsNullOrEmpty(item.Foto))
+                    {
+                        <img src="~/images/@item.Foto" width="70" class="rounded" />
+                    }
+                </td>
+                <td>@item.Nombres</td>
+                <td>@item.Apellidos</td>
+                <td>@item.Sexo</td>
+            </tr>
+        }
+    </tbody>
+</table>
